@@ -1,7 +1,7 @@
 Examples for code comparison in Aspose.Cells and Apache POI SS:
 
 * [Create New Workbook](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-New-Workbook)
-* [CreNew Worksheet](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-New-Worksheet)
+* [Create New Worksheet](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-New-Worksheet)
 * [Freeze Panes](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Freeze-Panes)
 * [Hide / Unhide Cells](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Hide---Unhide-Cells)
 * [Merge Cells](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Merge-Cells)
