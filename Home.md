@@ -3,7 +3,7 @@
 Project Aspose for Apache POI shows how different functionalities can be achieved using Aspose Java Components in comparison with Apache POI. Below are some code comparisons and features of Aspose that are not available in Apache POI
 
 **Aspose.Cells vs Apache POI SS (HSSF+XSSF)**
-* [Code Comparison for common features in **Aspose.Cells** and **Apache POI SS**]()
+* [Code Comparison for common features in **Aspose.Cells** and **Apache POI SS**](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Aspose.Cells-vs-Apache-POI-SS)
 * [Missing Features of Apache POI SS available in Aspose.Cells]()
 
 **Aspose.Slides vs Apache POI SL (HSLF+XSLF)**
