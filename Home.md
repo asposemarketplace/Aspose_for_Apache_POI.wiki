@@ -4,7 +4,7 @@ Project Aspose for Apache POI shows how different functionalities can be achieve
 
 **Aspose.Cells vs Apache POI SS (HSSF+XSSF)**
 * [Code Comparison for common features in **Aspose.Cells** and **Apache POI SS**](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Aspose.Cells-vs-Apache-POI-SS)
-* [Missing Features of Apache POI SS available in Aspose.Cells]
+* [Missing Features of Apache POI SS available in Aspose.Cells](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Missing-Features-of-Apache-POI-SS-available-in-Aspose.Cells)
 
 **Aspose.Slides vs Apache POI SL (HSLF+XSLF)**
 * [Code Comparison for common features in **Aspose.Slides** and **Apache POI SL**](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Aspose.Slides-vs-Apache-POI-SL)
