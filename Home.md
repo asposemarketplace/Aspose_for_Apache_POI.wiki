@@ -12,7 +12,7 @@ Project Aspose for Apache POI shows how different functionalities can be achieve
 
 **Aspose.Words vs Apache POI WP (HWPF+XWPF)**
 * [Code Comparison for common features in **Aspose.Words** and **Apache POI WP**](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Aspose.Words-vs-Apache-POI-WP)
-* [Missing Features of Apache POI WP available in Aspose.Words]
+* [Missing Features of Apache POI WP available in Aspose.Words](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Missing-Features-of-Apache-POI-WP-available-in-Aspose.Words)
 
 ## Why Aspose for Apache POI ?
 
