@@ -8,7 +8,7 @@ Project Aspose for Apache POI shows how different functionalities can be achieve
 
 **Aspose.Slides vs Apache POI SL (HSLF+XSLF)**
 * [Code Comparison for common features in **Aspose.Slides** and **Apache POI SL**](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Aspose.Slides-vs-Apache-POI-SL)
-* [Missing Features of Apache POI SL available in Aspose.Slides]
+* [Missing Features of Apache POI SL available in Aspose.Slides](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Missing-Features-of-Apache-POI-SL-available-in-Aspose.Slides)
 
 **Aspose.Words vs Apache POI WP (HWPF+XWPF)**
 * [Code Comparison for common features in **Aspose.Words** and **Apache POI WP**](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Aspose.Words-vs-Apache-POI-WP)
