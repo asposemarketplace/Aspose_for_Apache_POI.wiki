@@ -1,5 +1,6 @@
 ### Aspose.Cells
 
+#### Import Data from Arrays
 ```
 //Instantiating a Workbook object
 Workbook workbook = new Workbook();
@@ -15,9 +16,9 @@ String[] names = new String[]{"laurence chen", "roman korchagin", "kyle huang"};
 //Importing the array of names to 1st row and first column vertically
 Cells cells = worksheet.getCells();
 cells.importArray(names,0,0,false);
-Import Data from ArrayList
-
-//==================================================
+```
+#### Import Data from ArrayList
+```
 ArrayList<String> list = new ArrayList<String>();
 
 //Add few names to the list as string values
