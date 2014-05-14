@@ -3,12 +3,12 @@ Examples for code comparison in Aspose.Cells and Apache POI SS:
 **Working with Workbook**
 * [Create New Workbook](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-New-Workbook)
 * [Add Data in Cells](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Add-Data-in-Cells)
-* [Set Print Area]()
+* [Set Print Area](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Set-Print-Area)
 
 **Working with Worksheets**
 * [Create New Worksheet](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-New-Worksheet)
-* [Copy Sheet Within Workbook]()
-* [Re-Order Sheets Within Workbook]()
+* [Copy Sheet Within Workbook](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Copy-Sheet-Within-Workbook)
+* [Re-Order Sheets Within Workbook](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Re-Order-Sheets-Within-Workbook)
 
 **Working with Cells, Rows and Columns**
 * [Freeze Panes](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Freeze-Panes)
