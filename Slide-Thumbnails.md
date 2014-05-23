@@ -14,4 +14,4 @@ BufferedImage image = sld.getThumbnail(1f, 1f);
 ImageIO.write(image,"jpeg",new File("thumbnail.jpg"));
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.0/Slide.Thumbnail.Aspose.Slides.zip)
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.1/Slide.Thumbnail.Aspose.Slides.zip)
