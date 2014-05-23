@@ -9,4 +9,4 @@ SlideExCollection slds = pres.getSlides();
 slds.addClone(pres.getSlides().get_Item(0));
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.0/Clone.Slide.Aspose.Slides.zip)
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.1/Clone.Slide.Aspose.Slides.zip)
