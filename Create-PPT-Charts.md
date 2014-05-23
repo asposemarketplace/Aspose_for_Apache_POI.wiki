@@ -83,4 +83,4 @@ lbl.setId( 3);
 series.getLabels().add(lbl);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.0/Create.Charts.Aspose.Slides.zip)
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.1/Create.Charts.Aspose.Slides.zip)
