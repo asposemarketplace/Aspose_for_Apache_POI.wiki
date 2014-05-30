@@ -6,10 +6,10 @@
 DocumentBuilder db = DocumentBuilderFactory.newInstance().newDocumentBuilder();
 
 // Parse the XML data.
-org.w3c.dom.Document xmlData = db.parse("data/Customers.xml");
+org.w3c.dom.Document xmlData = db.parse("Customers.xml");
 
 // Open a template document.
-Document doc = new Document("data/TestFile.doc");
+Document doc = new Document("TestFile.doc");
 
 // Note that this class also works with a single repeatable region (and any nested regions).
 // To merge multiple regions at the same time from a single XML data source, use the XmlMailMergeDataSet class.
@@ -17,6 +17,6 @@ Document doc = new Document("data/TestFile.doc");
 doc.getMailMerge().execute(new XmlMailMergeDataTable(xmlData, "customer"));
 ```
 
-**Download** [Source Code]()
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Words-v1.1/Mail.Merge.from.XML.Data.Source.Aspose.Words.zip)
 
 [For More Examples, Please Visit **Aspose Docs**](http://www.aspose.com/docs/display/wordsjava/Programmers+Guide)
