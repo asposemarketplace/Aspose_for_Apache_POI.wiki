@@ -1,9 +1,23 @@
 Examples for features missing in Apache POI WP but available in Aspose.Words
 
+**Working with Document**
 * [Append Documents](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Append-Documents)
 * [Clone Documents](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Clone-Documents)
-* [Find and Replace Text in Documents](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Find-and-Replace-Text-in-Documents)
 * [Protect Documents](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Protect-Documents)
 * [Track Changes in Documents](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Track-Changes-in-Documents)
 
-**Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/archive/More-Features-in-Aspose.Words-v1.0.zip)
+**Working with Text**
+* [Find and Replace Text in Documents](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Find-and-Replace-Text-in-Documents)
+* [Insert Comments](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Insert-Comments)
+
+**Mail Merge**
+* [Mail Merge from XML Data Source](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Mail-Merge-from-XML-Data-Source)
+
+**More Examples**
+* [Insert Picture in Word Document](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Insert-Picture-in-Word-Document)
+* [Set Page Borders](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Set-Page-Borders)
+* [Moving the Cursor](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Moving-the-Cursor)
+
+**Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/archive/More-Features-in-Aspose.Words-v1.1.zip)
+
+[For More Examples, Please Visit **Aspose Docs**](http://www.aspose.com/docs/display/wordsjava/Programmers+Guide)
