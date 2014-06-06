@@ -6,7 +6,7 @@ Examples for code comparison in Aspose.Words and Apache POI WP:
 * [Extract Images from Word Document](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Extract-Images-from-Word-Document)
 * [Get Document Properties](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Get-Document-Properties)
 
-**Working with Headers and Footer**
+**Working with Header and Footer**
 * [Working with Headers](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Working-with-Headers-and-Footers)
 * [Working with Footers](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Working-with-Headers-and-Footers)
 
