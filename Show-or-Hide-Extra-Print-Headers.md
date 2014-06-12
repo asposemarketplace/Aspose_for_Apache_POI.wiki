@@ -8,6 +8,6 @@ int saveOptions =  MailMessageSaveOptions.HideExtraPrintHeader;
 message.save("data/AsposeHideExtraHeaders.mhtml", MailMessageSaveType.getMHtmlFormat(), saveOptions);
 ```
 
-**Download** [Source Code]()
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Email-v1.0/Show.Hide.Print.Headers.Aspose.Email.zip)
 
 [For More Examples, Please Visit **Aspose Docs**](http://www.aspose.com/docs/display/emailjava/Programmers+Guide)
