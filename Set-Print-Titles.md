@@ -11,4 +11,4 @@ pageSetup.setPrintTitleColumns("$A:$B");
 pageSetup.setPrintTitleRows("$1:$2");
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/untagged-4f342ae36a1f4dc41141/Set.Print.Titles.Aspose.Cells.zip)
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Cells-v1.1/Set.Print.Titles.Aspose.Cells.zip)
