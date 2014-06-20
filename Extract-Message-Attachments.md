@@ -55,4 +55,4 @@ for (int i = 0; i < message.getAttachments().size(); i++)
 }
 ```
 
-**Download** [Source Code]()
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Email-vs-HSMF-1.0/Extract.Message.Attachments.Aspose.Email.vs.Apache.POI.HSMF.zip)
