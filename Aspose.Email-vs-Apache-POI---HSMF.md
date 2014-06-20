@@ -11,7 +11,6 @@ Examples for code comparison between Aspose.Email and Apache POI HSMF for Micros
 * [Extract Message Body](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Extract-Message-Body)
 * [Extract Message Attachments](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Extract-Message-Attachments)
 
-### Feedback and Suggestions
+**Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/archive/Email-vs-HSMF-1.0.zip)
 
-* Many more examples are yet to come here. [Keep visiting us](http://www.aspose.com/docs/display/emailjava/Programmers+Guide).
-* Raise your queries and suggest more examples via [Aspose Forums](http://www.aspose.com/community/forums/default.aspx) or via this social coding site.
+[For More Examples, Please Visit **Aspose Docs**](http://www.aspose.com/docs/display/emailjava/Programmers+Guide)
