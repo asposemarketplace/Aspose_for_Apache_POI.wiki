@@ -21,4 +21,4 @@ opts.setImageSize(new Dimension(500, 400));
 pres.save("Aspose_PPT-TIFF.tiff", SaveFormat.Tiff,opts);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/untagged-93eae029c8914e0eb808/Convert.Slide.to.Image.Aspose.Slides.vs.Apache.POI.SL.zip)
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.1/Convert.Slide.to.Image.Aspose.Slides.vs.Apache.POI.SL.zip)
