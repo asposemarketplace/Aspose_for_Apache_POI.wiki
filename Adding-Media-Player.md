@@ -14,4 +14,4 @@ movieControl.getProperties().set_Item("URL", "C:\\Wildlife.wmv");
 newPptx.save("data/AsposeMediaPlayer.pptx", SaveFormat.Pptx); 
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/untagged-89ceb3d6c3cf6c0b8b70/Adding.Media.Player.Aspose.Slides.zip)
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.1/Adding.Media.Player.Aspose.Slides.zip)
