@@ -15,4 +15,4 @@ System.out.println("Text Body:"+ msg.getTextBody());
 System.out.println("Text Body HTML:"+ msg.getHtmlBody());
 ```
 
-**Download** [Source Code]()
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Email-vs-HSMF-1.0/Extract.Message.Body.Aspose.Email.vs.Apache.POI.HSMF.zip)
