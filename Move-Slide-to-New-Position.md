@@ -29,4 +29,4 @@ Slide slide = pres.getSlideByPosition(1);
 slide.setSlidePosition(5);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/untagged-93eae029c8914e0eb808/Move.Slide.to.New.Position.Aspose.Slides.vs.Apache.POI.SL.zip)
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.1/Move.Slide.to.New.Position.Aspose.Slides.vs.Apache.POI.SL.zip)
