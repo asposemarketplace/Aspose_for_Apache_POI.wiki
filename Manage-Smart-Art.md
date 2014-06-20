@@ -29,4 +29,4 @@ for (ShapeEx shape : pres.getSlides().get_Item(0).getShapes())
 }
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/untagged-89ceb3d6c3cf6c0b8b70/Manage.Smart.Art.Aspose.Slides.zip)
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.1/Manage.Smart.Art.Aspose.Slides.zip)
