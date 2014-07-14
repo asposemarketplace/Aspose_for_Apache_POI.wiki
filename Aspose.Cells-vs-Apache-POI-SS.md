@@ -9,6 +9,9 @@ Examples for code comparison in Aspose.Cells and Apache POI SS:
 * [Create New Worksheet](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-New-Worksheet)
 * [Copy Sheet Within Workbook](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Copy-Sheet-Within-Workbook)
 * [Re-Order Sheets Within Workbook](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Re-Order-Sheets-Within-Workbook)
+* [Zoom Factor](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Zoom-Factor)
+* [Header and Footers](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Header-and-Footers)
+
 
 **Working with Cells, Rows and Columns**
 * [Freeze Panes](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Freeze-Panes)
@@ -16,5 +19,10 @@ Examples for code comparison in Aspose.Cells and Apache POI SS:
 * [Merge Cells](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Merge-Cells)
 * [Auto Fit Row and Column](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Auto-Fit-Row-and-Column)
 
-**Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/archive/Cells-vs-SS-1.1.zip)
+**Working with Formatting Features**
+* [Working with Fonts](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Working-with-Fonts)
+* [Working with Colors](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Working-with-Colors)
+* [Working with Borders](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Working-with-Borders)
+
+**Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/archive/Cells-vs-SS-1.2.zip)
 
