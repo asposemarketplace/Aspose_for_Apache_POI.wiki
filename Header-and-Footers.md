@@ -11,7 +11,7 @@ header.setRight(HSSFHeader.font("Stencil-Normal", "Italic") +
 
 ### Aspose.Cells
 
-*Header*
+**Header**
 ```
 //Obtaining the reference of the PageSetup of the worksheet
 PageSetup pageSetup = workbook.getWorksheets().get(0).getPageSetup();
@@ -27,7 +27,7 @@ pageSetup.setHeader(1, "&\"Times New Roman,Bold\"&D-&T");
 pageSetup.setHeader(2, "&\"Times New Roman,Bold\"&12&F");
 ```
 
-*Footer*
+**Footer**
 ```
 //Setting a string at the left footer and changing the font of the footer
 pageSetup.setFooter(0, "Hello World! &\"Courier New\"&14 123");
