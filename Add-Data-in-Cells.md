@@ -50,4 +50,4 @@ cell.setStyle(style);
 workbook.save("DataInCells_Aspose.xls"); //Saving the Excel file
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Cells-vs-SS-1.0/DataInCells.Aspose.Cells.vs.Apache.POI.SS.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/879161)
