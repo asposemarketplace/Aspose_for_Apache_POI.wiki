@@ -38,4 +38,4 @@ worksheet.getCells().get(5,2).setValue("This is a test of merging");
 wbk.save("merge_Aspose.xls");
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Cells-vs-SS-1.0/MergeCells.Aspose.Cells.vs.Apache.POI.SS.rar)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/879165)
