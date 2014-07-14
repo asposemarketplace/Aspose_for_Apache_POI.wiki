@@ -21,4 +21,4 @@ cells.hideRow(2); //Hiding the 3rd row of the worksheet
 cells.hideColumn(1); //Hiding the 2nd column of the worksheet
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Cells-vs-SS-1.0/HideUnhideCells.Aspose.Cells.vs.Apache.POI.SS.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/879164)
