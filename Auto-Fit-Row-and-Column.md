@@ -29,4 +29,4 @@ worksheet.autoFitColumn(0); //Auto-fitting the 1st column of the worksheet
 workbook.save("AutoFit_Aspose.xls");
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Cells-vs-SS-1.0/AutoFitRowAndColumns.Aspose.Cells.vs.Apache.POI.SS.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/879157)
