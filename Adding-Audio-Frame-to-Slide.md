@@ -1,20 +1,24 @@
 ### Aspose.Slides
 
 ```
-//Instantiate a Presentation object that represents a PPT file
-Presentation pres = new Presentation("data/presentation.ppt");
+//Instantiate Presentation class that represents the PPTX
+Presentation pres = new Presentation();
 
-//Accessing a slide using its slide position
-Slide slide = pres.getSlideByPosition(2);
+//Get the first slide
+ISlide sld = pres.getSlides().get_Item(0);
 
-//Opening the audio file as a stream
+//Load the wav sound file to stram
 FileInputStream fstr = new FileInputStream(new File("C:\\logon.wav"));
 
-//Adding the embedded audio frame into the slide
-slide.getShapes().addAudioFrameEmbedded(2600, 1000, 500, 500, fstr);
+//Add Audio Frame
+IAudioFrame af = sld.getShapes().addAudioFrameEmbedded(50, 150, 100, 100, fstr);
 
-//Writing the presentation as a PPT file
-pres.write("data/AsposeAudio.ppt");
+//Set Play Mode and Volume of the Audio
+af.setPlayMode(AudioPlayModePreset.Auto);
+af.setVolume(AudioVolumeMode.Loud);
+
+//Write the PPTX file to disk
+pres.save("data/AsposeAudio.pptx", SaveFormat.Pptx);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.1/Adding.Audio.Frame.to.Slide.Aspose.Slides.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/881230)
