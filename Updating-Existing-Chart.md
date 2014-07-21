@@ -57,4 +57,4 @@ chart.setType(ChartType.ClusteredCylinder);
 pres.save("data/AsposeChartModified.pptx", SaveFormat.Pptx);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.2/Update.Existing.Charts.Aspose.Slides.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/881243)
