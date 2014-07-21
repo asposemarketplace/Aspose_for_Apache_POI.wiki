@@ -1,32 +1,38 @@
 ### Aspose.Slides
 
 ```
-//Instantiate the presentation
-PresentationEx pres = new PresentationEx();
-        
-//Access the presentation slide
-SlideEx slide = pres.getSlides().get_Item(0);
-        
+//==================
+//Adding Smart Art
+//==================
+
+//Instantiate Presentation Class
+Presentation pres = new Presentation();
+
+//Get first slide
+ISlide slide = pres.getSlides().get_Item(0);
+
 //Add Smart Art Shape
-SmartArtEx smart = slide.getShapes().addSmartArt(0, 0, 400, 400, SmartArtLayoutTypeEx.BasicBlockList);
+ISmartArt smart = slide.getShapes().addSmartArt(0, 0, 400, 400, SmartArtLayoutType.BasicBlockList);
 
 //Saving presentation
-pres.save("data/AsposeSmartArt.pptx",com.aspose.slides.SaveFormat.Pptx);
-
-//Load the desired the presentation
-//pres = new PresentationEx("data/AsposeSmartArt.pptx");
+pres.save("data/AsposeSmartArt.pptx", SaveFormat.Pptx);
+	    
+//=====================
+//Accessing Smart Art
+//=====================
+//Get first slide
+ISlide slide0 = pres.getSlides().get_Item(0);
 
 //Traverse through every shape inside first slide
-for (ShapeEx shape : pres.getSlides().get_Item(0).getShapes())
+for(IShape shape : slide0.getShapes())
 {
     //Check if shape is of SmartArt type
-    if (shape instanceof SmartArtEx)
+    if (shape instanceof ISmartArt)
     {
         //Typecast shape to SmartArtEx
-		System.out.println("Shape Found");
-		SmartArtEx smartArt = (SmartArtEx) shape;
+        ISmartArt smartArt = (ISmartArt)shape;
     }
 }
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.1/Manage.Smart.Art.Aspose.Slides.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/881236)
