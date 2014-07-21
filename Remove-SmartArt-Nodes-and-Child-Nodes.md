@@ -63,4 +63,4 @@ for (IShape shape : pres1.getSlides().get_Item(0).getShapes())
 pres1.save("data/AsposeRemoveSmartArtNodeByPosition.pptx", SaveFormat.Pptx);
 ```
 
-**Download** [Source Code]()
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/881238)
