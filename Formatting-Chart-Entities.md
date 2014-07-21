@@ -156,4 +156,4 @@ chart.getPlotArea().getFormat().getFill().getSolidFillColor().setColor(new Color
 pres.save("data/AsposeFormattedChart.pptx", SaveFormat.Pptx);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.2/Format.Chart.Entities.Aspose.Slides.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/881235)
