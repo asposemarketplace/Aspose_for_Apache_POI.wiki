@@ -1,32 +1,65 @@
 ### Aspose.Slides
 
 ```
+// ======================================
+// Adding Slide Comments
+// ======================================
 Presentation pres = new Presentation();
 
-//Getting first slide
-Slide slide = pres.getSlides().get_Item(0);
- 
-//Adding Author
-CommentAuthor author = pres.getCommentAuthors().addAuthor("Aspose");
+// Adding Empty slide
+pres.getSlides().addEmptySlide(pres.getLayoutSlides().get_Item(0));
 
-//Position of comments
-java.awt.Point point = new  java.awt.Point(100,100);
+// Adding Author
+ICommentAuthor author = pres.getCommentAuthors().addAuthor("Aspose", "AS");
 
+// Position of comments
+java.awt.geom.Point2D.Float point = new java.awt.geom.Point2D.Float(0.2f, 0.2f);
 java.util.Date date = new java.util.Date();
 
-//Adding Slide comments
-slide.getSlideComments().addComment(author, "MF", "Hello User, this is slide comment", date, point);
+// Adding slide comment for an author on slide 1
+author.getComments().addComment("Hello Mudassir, this is slide comment",
+		pres.getSlides().get_Item(0), point, date);
 
-//Adding Empty slide
-slide = pres.addEmptySlide();
+// Adding slide comment for an author on slide 1
+author.getComments().addComment("Hello Mudassir, this is second slide comment",
+		pres.getSlides().get_Item(1), point, date);
 
-//Position of comments
-java.awt.Point point2 = new java.awt.Point(500,1400);
-   
-//Adding Slide comments
-slide.getSlideComments().addComment(author,"MF","Hello User, this is second slide comment", date,point2);
+// Accessing ISlide 1
+ISlide slide = pres.getSlides().get_Item(0);
 
-pres.write("AsposeComments.ppt");
+// if null is passed as an argument then it will bring comments from all
+// authors on selected slide
+IComment[] Comments = slide.getSlideComments(author);
+
+// Accessing the comment at index 0 for slide 1
+String str = Comments[0].getText();
+
+pres.save("data/AsposeComments.pptx", SaveFormat.Pptx);
+
+if (Comments.length > 0)
+{
+	// Select comments collection of Author at index 0
+	ICommentCollection commentCollection = Comments[0].getAuthor().getComments();
+
+	String Comment = commentCollection.get_Item(0).getText();
+}
+
+// ======================================
+// Accessing Slide Comments
+// ======================================
+
+// Presentation pres = new Presentation("data/AsposeComments.pptx");
+for (ICommentAuthor author1 : pres.getCommentAuthors())
+{
+	for (IComment comment : author1.getComments())
+	{
+		System.out.println("ISlide :"
+			+ comment.getSlide().getSlideNumber()
+			+ " has comment: " + comment.getText()
+			+ " with Author: " + comment.getAuthor().getName()
+			+ " posted on time :" + comment.getCreatedTime() + "\n");
+	}
+}
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/More-Features-in-Aspose.Slides-v1.1/Working.with.PPT.Comments.Aspose.Slides.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/881244)
