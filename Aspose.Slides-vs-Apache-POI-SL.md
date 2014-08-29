@@ -2,6 +2,7 @@ Examples for code comparison in Aspose.Slides and Apache POI SL:
 
 **Working with Presentation**
 * [Create New Presentation](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-New-Presentation)
+* [Open and Save Presentation](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Open-and-Save-Presentation)
 * [Add Slides to Presentation](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Add-Slides-to-Presentation)
 * [Delete Slides from Presentation](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Delete-Slides-from-Presentation)
 * [Count Number of Slides](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Count-Number-of-Slides)
@@ -12,9 +13,13 @@ Examples for code comparison in Aspose.Slides and Apache POI SL:
 * [Move Slide to New Position](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Move-Slide-to-New-Position)
 * [Create Slides with Different Layouts](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-Slides-with-Different-Layouts)
 * [Convert Slide to Image](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Convert-Slide-to-Image)
+* [Set Slide Title](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Set-Slide-Title)
 
+**Working with Text**
+* [Format Text](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Format-Text)
+* [Hyperlinks](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Hyperlinks)
 **Working with Tables**
 * [Create Table](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-Table)
 
 
-**Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/archive/Slides-vs-SL-1.1.zip)
+**Download:** [Sample Code](https://asposeapachepoi.codeplex.com/downloads/get/901728)
