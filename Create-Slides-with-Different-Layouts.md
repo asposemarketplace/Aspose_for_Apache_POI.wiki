@@ -24,16 +24,17 @@ XSLFSlide slide2 = ppt.createSlide(titleBodyLayout);
 ### Aspose.Slides
 
 ```
-//Instantiate a Presentation object that represents a PPT file
-Presentation pres = new Presentation("presentation.ppt");
+//Instantiate Presentation class that represents the presentation file
+Presentation pres = new Presentation();
 
-// Body Slide
-pres.addBodySlide();
-pres.addDoubleBodySlide();
-pres.addEmptySlide();
-pres.addHeaderSlide();
-pres.addTitleSlide();
+//Instantiate SlideCollection calss
+ISlideCollection slds = pres.getSlides();
 
+for (int i = 0; i < pres.getLayoutSlides().size(); i++)
+{
+    //Add an empty slide to the Slides collection
+    slds.addEmptySlide(pres.getLayoutSlides().get_Item(i));
+}
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.1/Create.Slides.with.Different.Layouts.Aspose.Slides.vs.Apache.POI.SL.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/901719)
