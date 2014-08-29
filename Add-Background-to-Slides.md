@@ -12,24 +12,22 @@ fill.setPictureData(idx);
 ### Aspose.Slides
 
 ```
-//Accessing a slide using its slide position
-Slide slide = pres.getSlideByPosition(1);
+//Instantiate the Presentation class that represents the presentation file
+Presentation pres = new Presentation();
 
-//Disable following master background settings
-slide.setFollowMasterBackground(false);
+//Set the background with Image
+pres.getSlides().get_Item(0).getBackground().setType (BackgroundType.OwnBackground);
+pres.getSlides().get_Item(0).getBackground().getFillFormat().setFillType ( FillType.Picture);
+pres.getSlides().get_Item(0).getBackground().getFillFormat().getPictureFillFormat().setPictureFillMode( PictureFillMode.Stretch);
 
-//Setting the fill type of the background to picture
-slide.getBackground().getFillFormat().setType(FillType.Picture);
+//Set the picture
+IPPImage imgx =null;
+imgx = pres.getImages().addImage(new FileInputStream(new File("data/background.jpg")));
 
-//Creating a picture object that will be used as a slide background
-Picture pic = new Picture(pres , ImageIO.read(new File("data/background.jpg")));
+//Image imgx = pres.getImages().addImage(image);
+//Add image to presentation's images collection
 
-//Adding the picture object to pictures collection of the presentation
-//After the picture object is added, the picture is given a unique picture Id
-int picId = pres.getPictures().add(pic);
-
-//Setting the picture Id of the slide background to the Id of the picture object
-slide.getBackground().setPictureId(picId);
+pres.getSlides().get_Item(0).getBackground().getFillFormat().getPictureFillFormat().getPicture().setImage (imgx);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.0/Add.Background.Aspose.Slides.vs.Apache.POI.SL.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/901714)
