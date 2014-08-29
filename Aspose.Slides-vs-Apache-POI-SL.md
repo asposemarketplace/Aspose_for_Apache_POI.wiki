@@ -16,8 +16,10 @@ Examples for code comparison in Aspose.Slides and Apache POI SL:
 * [Set Slide Title](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Set-Slide-Title)
 
 **Working with Text**
+
 * [Format Text](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Format-Text)
 * [Hyperlinks](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Hyperlinks)
+
 **Working with Tables**
 * [Create Table](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-Table)
 
