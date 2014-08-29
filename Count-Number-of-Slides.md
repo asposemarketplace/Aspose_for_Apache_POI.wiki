@@ -9,9 +9,9 @@ System.out.println("Total Slides Count: " + ppt.getSlides().length);
 
 ```
 //Instantiate a PresentationEx object that represents a PPTX file
-PresentationEx pres = new PresentationEx("presentation.pptx");
+Presentation pres = new Presentation("data/presentation.pptx");
 
-System.out.println("Total Slides Count: " + pres.getSlides().getCount());
+System.out.println("Total Slides in Count: " + pres.getSlides().size());
 ```
 
 **Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.1/Count.Number.of.Slides.Aspose.Slides.vs.Apache.POI.SL.zip)
