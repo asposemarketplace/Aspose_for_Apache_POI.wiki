@@ -9,7 +9,7 @@ PPTX2PNG.main(new String[]{"presentation.pptx"});
 
 ```
 //Instantiate a PresentationEx object that represents a PPTX file
-PresentationEx pres = new PresentationEx("presentation.pptx");
+Presentation pres = new Presentation("data/presentation.pptx");
 
 //Instantiate the TiffOptions class
 TiffOptions opts = new TiffOptions();
@@ -18,7 +18,7 @@ TiffOptions opts = new TiffOptions();
 opts.setImageSize(new Dimension(500, 400));
 
 //Save the prsentation to TIFF with specified image size
-pres.save("Aspose_PPT-TIFF.tiff", SaveFormat.Tiff,opts);
+pres.save("data/Aspose_PPT-TIFF.tiff", SaveFormat.Tiff, opts);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.1/Convert.Slide.to.Image.Aspose.Slides.vs.Apache.POI.SL.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/901717)
