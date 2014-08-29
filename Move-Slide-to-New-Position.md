@@ -16,17 +16,13 @@ ppt.setSlideOrder(slides[0], 4);
 
 ```
 //Instantiate a Presentation object that represents a PPT file
-Presentation pres = new Presentation("presentation.ppt");
-
-// add slides
-...
-...
-
+Presentation pres = new Presentation("data/presentation.ppt");
+		
 //Accessing a slide using its slide position
-Slide slide = pres.getSlideByPosition(1);
+ISlide slide = pres.getSlides().get_Item(0);
 
 //Change the position of the selected slide
-slide.setSlidePosition(5);
+slide.setSlideNumber(2);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.1/Move.Slide.to.New.Position.Aspose.Slides.vs.Apache.POI.SL.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/901724)
