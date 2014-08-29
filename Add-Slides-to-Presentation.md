@@ -21,4 +21,4 @@ Presentation pres = new Presentation("data/presentation.pptx");
 ISlide slide = pres.getSlides().addEmptySlide(pres.getLayoutSlides().get_Item(0));
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.0/Add.Slides.Aspose.Slides.vs.Apache.POI.SL.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/901716)
