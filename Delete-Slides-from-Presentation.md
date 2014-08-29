@@ -20,4 +20,4 @@ ISlide slide = pres.getSlides().get_Item(0);
 pres.getSlides().remove(slide); //Removing a slide using its reference
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/download/Slides-vs-SL-1.0/Delete.Slides.Aspose.Slides.vs.Apache.POI.SL.zip)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/901721)
