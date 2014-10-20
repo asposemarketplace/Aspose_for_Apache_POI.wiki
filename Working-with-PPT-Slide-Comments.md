@@ -17,11 +17,11 @@ java.awt.geom.Point2D.Float point = new java.awt.geom.Point2D.Float(0.2f, 0.2f);
 java.util.Date date = new java.util.Date();
 
 // Adding slide comment for an author on slide 1
-author.getComments().addComment("Hello Mudassir, this is slide comment",
+author.getComments().addComment("Hello Aspose, this is slide comment",
 		pres.getSlides().get_Item(0), point, date);
 
 // Adding slide comment for an author on slide 1
-author.getComments().addComment("Hello Mudassir, this is second slide comment",
+author.getComments().addComment("Hello Aspose, this is second slide comment",
 		pres.getSlides().get_Item(1), point, date);
 
 // Accessing ISlide 1
@@ -62,4 +62,4 @@ for (ICommentAuthor author1 : pres.getCommentAuthors())
 }
 ```
 
-**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/881244)
+**Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/921058)
