@@ -27,8 +27,3 @@ workbook.save(dataPath + "AsposeChartWatermarked_Out.xls", SaveFormat.EXCEL_97_T
 ```
 
 **Download** [Source Code](https://asposeapachepoi.codeplex.com/downloads/get/930304)
-
-### Feedback and Suggestions
-
-* Many more examples are available at [Aspose Docs](http://www.aspose.com/docs/display/cellsjava/Home).
-* Raise your queries and suggest more examples via [Aspose Forums](http://www.aspose.com/community/forums/default.aspx) or via this social coding site.
