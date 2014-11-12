@@ -35,6 +35,3 @@ Examples for features missing in Apache POI SS but available in Aspose.Cells:
 **Download:** [Sample Code](https://asposeapachepoi.codeplex.com/releases/view/137669)
 
 ### Feedback and Suggestions
-
-* Many more examples are available at [Aspose Docs](http://www.aspose.com/docs/display/cellsjava/Home).
-* Raise your queries and suggest more examples via [Aspose Forums](http://www.aspose.com/community/forums/default.aspx) or via this social coding site.
