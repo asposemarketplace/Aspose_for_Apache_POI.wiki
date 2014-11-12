@@ -33,5 +33,3 @@ Examples for features missing in Apache POI SS but available in Aspose.Cells:
 * [Convert XLS to PDF](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Convert-XLS-to-PDF)
 
 **Download:** [Sample Code](https://asposeapachepoi.codeplex.com/releases/view/137669)
-
-### Feedback and Suggestions
