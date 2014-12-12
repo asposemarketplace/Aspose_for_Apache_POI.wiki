@@ -32,5 +32,3 @@ Examples for features missing in Apache POI WP but available in Aspose.Words
 
 
 **Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/releases/tag/More-Features-in-Aspose.Words-v1.3)
-
-[For More Examples, Please Visit **Aspose Docs**](http://www.aspose.com/docs/display/wordsjava/Programmers+Guide)
