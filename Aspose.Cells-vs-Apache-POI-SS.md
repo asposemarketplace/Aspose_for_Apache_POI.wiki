@@ -28,10 +28,11 @@ Examples for code comparison in Aspose.Cells and Apache POI SS:
 * [Merge Cells](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Merge-Cells)
 * [Auto Fit Row and Column](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Auto-Fit-Row-and-Column)
 * [Iterate Rows and Columns](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Iterate-Rows-and-Columns)
+
 **Working with Formatting Features**
 
 * [Working with Fonts](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Working-with-Fonts)
 * [Working with Colors](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Working-with-Colors)
 * [Working with Borders](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Working-with-Borders)
 
-**Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_for_Apache_POI/archive/Cells-vs-SS-1.2.zip)
+**Download:** [Sample Code](https://asposeapachepoi.codeplex.com/downloads/get/1424195)
