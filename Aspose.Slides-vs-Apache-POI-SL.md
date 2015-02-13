@@ -21,10 +21,21 @@ Examples for code comparison in Aspose.Slides and Apache POI SL:
 
 * [Format Text](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Format-Text)
 * [Hyperlinks](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Hyperlinks)
+* [Create Bullet List in Presentation](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-Bullet-List-in-Presentation)
+
+**Working with Header Footer**
+
+* [Create Presentation Header Footer](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-Presentation-Header-Footer)
+* [Extract Header Footer from Presentation](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Extract-Header-Footer-from-Presentation)
+
+**Working with Auto Shapes**
+
+* [Insert Auto Shapes in Presentation](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Insert-Auto-Shapes-in-Presentation)
+* [Get Shapes from Presentation Slide](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Get-Shapes-from-Presentation-Slide)
 
 **Working with Tables**
 
 * [Create Table](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-Table)
 
 
-**Download:** [Sample Code](https://asposeapachepoi.codeplex.com/downloads/get/901728)
+[![Download](http://cdn.aspose.com/Images/marketplace/free-download-icon-aspose-mp.png)](https://asposeapachepoi.codeplex.com/releases/view/611600)
