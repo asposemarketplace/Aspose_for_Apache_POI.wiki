@@ -4,7 +4,7 @@ Examples for features missing in Apache POI Outlook HSMF but available in Aspose
 * [Set Color Category for Outlook Message - MSG](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Set-Color-Category-for-Outlook-Message---MSG)
 * [Create Draft Appointment Request](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Create-Draft-Appointment-Request)
 * [Formatting an Appointment](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Formatting-an-Appointment)
-* [Creating New Calender Item](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Creating-New-Calendar-Item)
+* [Creating New Calendar Item](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Creating-New-Calendar-Item)
 * [Creating Audio Reminder](https://github.com/asposemarketplace/Aspose_for_Apache_POI/wiki/Creating-Audio-Reminder)
 
 **Working with Emails**
